@@ -1,0 +1,7 @@
+.git/
+.env*
+tests/
+supabase/
+README.md
+VALIDATION.md
+SOURCES.md
